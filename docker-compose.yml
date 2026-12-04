@@ -1,0 +1,23 @@
+﻿
+services:
+  n8n:
+    image: docker.n8n.io/n8nio/n8n
+    container_name: n8n
+    restart: unless-stopped
+    ports:
+      - "5678:5678"
+    environment:
+      GENERIC_TIMEZONE: Asia/Kolkata
+      TZ: Asia/Kolkata
+      N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS: "true"
+      WEBHOOK_URL: https://lloyd-laboratory-shadow-tel.trycloudflare.com/
+      N8N_EDITOR_BASE_URL: https://lloyd-laboratory-shadow-tel.trycloudflare.com/
+      N8N_HOST: lloyd-laboratory-shadow-tel.trycloudflare.com
+      N8N_PROTOCOL: https
+      N8N_PROXY_HOPS: "1"
+    volumes:
+      - n8n_data:/home/node/.n8n
+
+volumes:
+  n8n_data:
+
