@@ -30,6 +30,7 @@ The system automatically:
 The goal is to make task management faster, easier, and more accessible through natural conversation.
 
 ---
+<img width="1778" height="726" alt="image" src="https://github.com/user-attachments/assets/18e22d24-f751-413d-b1df-526f6da8f16d" />
 
 ## ✨ Features
 
