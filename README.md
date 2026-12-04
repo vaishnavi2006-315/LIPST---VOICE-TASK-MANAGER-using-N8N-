@@ -1,14 +1,13 @@
 <img width="1852" height="627" alt="image" src="https://github.com/user-attachments/assets/2a4270f9-78ae-4fff-b485-5f02da92c2ee" />
 
-# LIPSY---VOICE-TASK-MANAGER-using-N8N-
-AI-powered Telegram voice assistant for task extraction, deadline management and Notion integration using n8n.
-# 🎙️ LIPST — AI-Powered Voice Task Manager Using n8n
+🎙️ LIPSY — AI-Powered Voice Task Manager Using n8n
 
 **Turn your voice into organized tasks with AI.**
 
 LIPST is an AI-powered Telegram voice assistant that converts natural-language voice messages into structured tasks, understands deadlines, assigns priorities, and automatically saves tasks to a Notion database.
 
 Built using **n8n, Docker, Telegram Bot API, Whisper Speech Recognition, and Notion API**, the system simplifies personal task management through voice-based interaction.
+<img width="935" height="637" alt="image" src="https://github.com/user-attachments/assets/c74bf8b5-f03c-499c-a908-5d6fcd1af6b4" />
 
 ---
 
@@ -74,6 +73,7 @@ Receives confirmation messages after tasks are successfully created.
 - Supports external Telegram webhook connectivity through Cloudflare Tunnel.
 
 ---
+![Uploading image.png…]()
 
 ## 🛠️ Technology Stack
 
